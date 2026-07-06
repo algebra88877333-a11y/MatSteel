@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — MAT Steel</title>
+<meta name="description" content="Contact the MAT Steel studio in Istanbul.">
+<meta property="og:title" content="Contact — MAT Steel">
+<meta property="og:description" content="Contact the MAT Steel studio in Istanbul.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="./">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">MAT STEEL</a>
+    <div class="nav-links">
+      <a href="index.html" data-en="Home" data-tr="Anasayfa">Home</a>
+      <a href="products.html" data-en="Products" data-tr="Ürünler">Products</a>
+      <a href="gallery.html" data-en="Gallery" data-tr="Galeri">Gallery</a>
+      <a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="chip lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+      <button class="chip lang-btn" data-lang="tr" onclick="setLang('tr')">TR</button>
+      <button class="chip" onclick="toggleTheme()" title="Toggle theme">☾</button>
+    </div>
+  </div>
+</nav>
+
+<section class="container">
+  <span class="eyebrow reveal">(CONTACT / WRITE TO US)</span>
+  <h1 class="reveal" data-en="Say hello." data-tr="Merhaba deyin.">Say hello.</h1>
+  <p class="serif reveal" style="max-width:600px;margin-top:16px" data-en="For orders, wholesale, hospitality projects or press — write to the studio and we will respond within one working day." data-tr="Siparişler, toptan, projeler veya basın için — bir iş günü içinde yanıtlayalım.">For orders, wholesale, hospitality projects or press — write to the studio.</p>
+  <div class="contact-grid" style="margin-top:48px">
+    <div>
+      <h3 style="text-transform:uppercase;letter-spacing:.15em;font-size:12px;margin-bottom:12px" data-en="Studio" data-tr="Atölye">Studio</h3>
+      <p>MAT Steel Metal<br>Istanbul, Türkiye</p>
+      <h3 style="text-transform:uppercase;letter-spacing:.15em;font-size:12px;margin:24px 0 12px" data-en="Reach us" data-tr="Bize ulaşın">Reach us</h3>
+      <p>info@matsteelmetal.com<br>+90 212 000 0000</p>
+      <h3 style="text-transform:uppercase;letter-spacing:.15em;font-size:12px;margin:24px 0 12px" data-en="Service" data-tr="Hizmet">Service</h3>
+      <p data-en="Open Monday – Saturday, 09:00 – 18:00" data-tr="Pazartesi – Cumartesi, 09:00 – 18:00">Open Monday – Saturday, 09:00 – 18:00</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Message sent ✓'">
+      <label data-en="Name" data-tr="İsim">Name</label><input required>
+      <label data-en="Email" data-tr="E-posta">Email</label><input type="email" required>
+      <label data-en="Subject" data-tr="Konu">Subject</label><input>
+      <label data-en="Message" data-tr="Mesaj">Message</label><textarea required></textarea>
+      <button class="btn" type="submit" style="margin-top:20px" data-en="Send message" data-tr="Gönder">Send message</button>
+    </form>
+  </div>
+</section>
+
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 MAT Steel Tableware</div>
+    <div class="footer-links">
+      <a href="index.html" data-en="Home" data-tr="Anasayfa">Home</a>
+      <a href="products.html" data-en="Products" data-tr="Ürünler">Products</a>
+      <a href="gallery.html" data-en="Gallery" data-tr="Galeri">Gallery</a>
+      <a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a>
+    </div>
+    <div data-en="Designed in Istanbul." data-tr="İstanbul'da tasarlandı.">Designed in Istanbul.</div>
+  </div>
+</footer>
+<script src="app.js"></script>
+
+</body>
+</html>
